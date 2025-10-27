@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Development - BoostMotive</title>
+  <link rel="stylesheet" href="assets/css/web_development.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #333;
+    }
+
+    /* ===== Hero Section ===== */
+    .web-dev-hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 10%;
+      background: #f9fff5;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .web-dev-text {
+      flex: 1;
+      min-width: 320px;
+    }
+
+    .web-dev-text h2 {
+      color: #8ee000;
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .web-dev-text p {
+      line-height: 1.8;
+      color: #555;
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+    }
+
+    .btn-quote {
+      display: inline-block;
+      background-color: #8ee000;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .btn-quote:hover {
+      background-color: #78c600;
+    }
+
+    .web-dev-image img {
+      width: 100%;
+      max-width: 480px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ===== Features Section ===== */
+    .features-section {
+      padding: 70px 10%;
+      background: #fff;
+      text-align: center;
+    }
+
+    .features-section h3 {
+      color: #8ee000;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px 60px;
+      text-align: left;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .feature-item span {
+      color: #8ee000;
+      font-size: 1.4rem;
+      margin-top: 2px;
+    }
+
+    .feature-item p {
+      margin: 0;
+      color: #444;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .web-dev-hero {
+        text-align: center;
+      }
+      .web-dev-text {
+        order: 2;
+      }
+      .web-dev-image {
+        order: 1;
+      }
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+    <section class="hero-container" id="home">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="http://localhost/wordpress/wp-content/uploads/2025/10/1114951_Man_Woman_3840x2160-1.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <header class="header">
+  <div class="logo">
+    <img src="http://localhost/wordpress/wp-content/uploads/2025/10/WhatsApp_Image_2025-10-14_at_9.48.18_PM__1_-removebg-preview.png" 
+         alt="BoostMotive Logo" class="logo-img">
+    <span class="logo-text">BoostMotive</span>
+  </div>
+
+  <div class="menu-toggle" id="menuToggle">☰</div>
+
+  <nav class="nav-menu" id="navMenu">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="service.html" class="nav-link">Services</a>
+    <a href="http://localhost/wordpress/our-blogs/" class="nav-link">Our Blogs</a>
+    <a href="contact.html" class="nav-link">Contact Us</a>
+  </nav>
+
+  <a href="portfolio.html" class="btn-quote">Portfolio</a>
+</header>
+
+    <div class="hero-section">
+      <div class="hero-inner">
+        <div class="scroll-animate" style="transition-delay: 100ms;">
+          <div class="badge">
+            <span>★</span>
+            <span>Your Vision, Amplified by Technology</span>
+            <span>→</span>
+          </div>
+        </div>
+
+        <div class="scroll-animate" style="transition-delay: 200ms;">
+          <h2 class="subtitle">Transforming Ideas Into</h2>
+          <h1 class="title">
+            <span class="rotating-text">
+              <span class="text-item active">PPC Management</span>
+              <span class="text-item">SEO Optimization</span>
+              <span class="text-item">Web Development</span>
+            </span>
+          </h1>
+        </div>
+
+        <p class="description scroll-animate" style="transition-delay: 300ms;">
+          We craft digital experiences that captivate, convert, and scale.
+          From stunning websites to intelligent AI solutions,
+          <strong>we build the future of your brand.</strong>
+        </p>
+
+        <div class="cta-buttons scroll-animate" style="transition-delay: 400ms;">
+          <button class="btn-primary">Let's Create Magic Together →</button>
+          <button class="btn-secondary">View Our Work</button>
+        </div>
+
+        <div class="social-proof scroll-animate" style="transition-delay: 500ms;">
+          <span>⭐</span>
+          <span>Clutch</span>
+          <div class="divider"></div>
+          <span>4.8</span>
+          <div class="divider"></div>
+          <span>50+ Reviews</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ======= Hero Section ======= -->
+  <section class="web-dev-hero">
+    <div class="web-dev-text">
+      <h2>Website Development</h2>
+      <p>
+        At <strong>BoostMotive</strong>, we build digital experiences that blend creativity with performance. 
+        Our websites are tailored to reflect your brand, attract customers, and convert visitors into loyal clients. 
+        From custom UI/UX to secure backend systems — we handle it all with precision.
+      </p>
+      <a href="contact.html" class="btn-quote">Get a Quote</a>
+    </div>
+    <div class="web-dev-image">
+      <img src="assets/images/pexels-photo-1779487.jpg" alt="Website Development">
+    </div>
+  </section>
+
+  <!-- ======= Features Section ======= -->
+  <section class="features-section">
+    <h3>Key Features</h3>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <span>✔️</span>
+        <p>Custom-designed layouts optimized for brand identity and user experience.</p>
+      </div>
+      <div class="feature-item">
+        <span>✔️</span>
+        <p>Fully responsive websites that look great on desktop, tablet, and mobile.</p>
+      </div>
+      <div class="feature-item">
+        <span>✔️</span>
+        <p>Integrated CMS solutions (WordPress, Shopify, or tailor-made admin panels).</p>
+      </div>
+      <div class="feature-item">
+        <span>✔️</span>
+        <p>Optimized page loading speed and performance-focused development.</p>
+      </div>
+      <div class="feature-item">
+        <span>✔️</span>
+        <p>SEO-ready architecture to improve your site’s search engine visibility.</p>
+      </div>
+      <div class="feature-item">
+        <span>✔️</span>
+        <p>End-to-end security, scalability, and post-launch maintenance support.</p>
+      </div>
+    </div>
+  </section>
+<script>
+const projectData = {
+  project1: {
+    title: "NextGen Web Platform",
+    link: "https://yourlink1.com",
+    description: "This project was designed to redefine user experience through performance-focused architecture.",
+    improvements: [
+      "Reduced load time by 45%",
+      "Integrated dynamic caching and lazy loading",
+      "Improved SEO score from 70 to 95"
+    ],
+    goals: [
+      "Deliver faster performance",
+      "Enhance user retention",
+      "Boost organic visibility"
+    ]
+  },
+  project2: {
+    title: "eCommerce Experience",
+    link: "https://yourlink2.com",
+    description: "Developed a responsive eCommerce site that improved checkout conversions by 28%.",
+    improvements: [
+      "Added one-click checkout",
+      "Implemented mobile-first UI",
+      "Integrated AI-based product recommendations"
+    ],
+    goals: [
+      "Increase sales",
+      "Optimize UX",
+      "Enhance repeat customer rate"
+    ]
+  },
+  project3: {
+    title: "Analytics Dashboard",
+    link: "https://yourlink3.com",
+    description: "Built a real-time data visualization platform for monitoring business KPIs.",
+    improvements: [
+      "Added live data sync using WebSockets",
+      "Enhanced visual clarity and accessibility",
+      "Reduced data latency by 60%"
+    ],
+    goals: [
+      "Empower decision making",
+      "Provide real-time insights",
+      "Improve data reliability"
+    ]
+  },
+  project4: {
+    title: "SEO Automation Tool",
+    link: "https://yourlink4.com",
+    description: "Created an automation tool to track and boost search performance intelligently.",
+    improvements: [
+      "Automated keyword ranking analysis",
+      "Integrated content scoring",
+      "Improved crawl indexing speed"
+    ],
+    goals: [
+      "Streamline SEO processes",
+      "Enhance visibility",
+      "Save manual analysis time"
+    ]
+  },
+  project5: {
+    title: "Marketing Landing Page",
+    link: "https://yourlink5.com",
+    description: "Developed a landing page for conversion tracking and analytics testing.",
+    improvements: [
+      "Improved conversion rate by 34%",
+      "Optimized loading to under 2 seconds",
+      "Enabled dynamic A/B testing"
+    ],
+    goals: [
+      "Increase leads",
+      "Test design performance",
+      "Refine user behavior tracking"
+    ]
+  }
+};
+
+function showProject(key) {
+  const details = projectData[key];
+  const container = document.getElementById("projectDetails");
+  
+  container.innerHTML = `
+    <h2>${details.title}</h2>
+    <p>${details.description}</p>
+    <h3 style="color:#74c69d;">Key Improvements:</h3>
+    <ul>${details.improvements.map(i => `<li>${i}</li>`).join('')}</ul>
+    <h3 style="color:#74c69d;">Goals Achieved:</h3>
+    <ul>${details.goals.map(g => `<li>${g}</li>`).join('')}</ul>
+    <a href="${details.link}" target="_blank" class="live-btn">Open Live Demo</a>
+  `;
+  
+  container.classList.add("active");
+  container.scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+  <script>
+    // Rotating Text Animation
+    const textItems = document.querySelectorAll('.text-item');
+    let currentIndex = 0;
+
+    function rotateText() {
+      textItems[currentIndex].classList.remove('active');
+      currentIndex = (currentIndex + 1) % textItems.length;
+      textItems[currentIndex].classList.add('active');
+    }
+
+    setInterval(rotateText, 3000);
+
+    // Scroll Animations
+    const observerOptions = {
+      threshold: 0.2,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-in');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.scroll-animate').forEach((el) => {
+      observer.observe(el);
+    });
+
+    // Horizontal Scrolling Services
+    const services = [
+      { icon: '🎯', title: 'AIO', description: 'All-In-One marketing strategies' },
+      { icon: '🔍', title: 'SEO', description: 'Search engine optimization' },
+      { icon: '💻', title: 'Web Development', description: 'Custom website solutions' },
+      { icon: '📱', title: 'SMM', description: 'Social media marketing' },
+      { icon: '📍', title: 'Google Maps', description: 'Local business listing' },
+      { icon: '📈', title: 'PPC', description: 'Pay-per-click campaigns' }
+    ];
+
+    const scrollContainer = document.getElementById('horizontalScroll');
+    const duplicatedServices = [...services, ...services, ...services];
+
+    duplicatedServices.forEach(service => {
+      const card = document.createElement('div');
+      card.className = 'service-card-horizontal';
+      card.innerHTML = `
+        <div class="icon-circle">${service.icon}</div>
+        <div class="card-title">${service.title}</div>
+        <div class="card-description">${service.description}</div>
+      `;
+      scrollContainer.appendChild(card);
+    });
+
+    let scrollPosition = 0;
+    const scrollSpeed = 0.5;
+    let animationFrameId;
+    let isPaused = false;
+
+    function scroll() {
+      if (!isPaused) {
+        scrollPosition += scrollSpeed;
+        
+        if (scrollPosition >= scrollContainer.scrollWidth / 2) {
+          scrollPosition = 0;
+        }
+        
+        scrollContainer.scrollLeft = scrollPosition;
+      }
+      animationFrameId = requestAnimationFrame(scroll);
+    }
+
+    animationFrameId = requestAnimationFrame(scroll);
+
+    scrollContainer.addEventListener('mouseenter', () => {
+      isPaused = true;
+    });
+
+    scrollContainer.addEventListener('mouseleave', () => {
+      isPaused = false;
+    });
+
+    // Services Grid
+    const gridServices = [
+      { icon: '💻', title: 'Website Development', description: 'Establish a powerful online presence with a professionally crafted, responsive website that enhances brand visibility.' },
+      { icon: '📱', title: 'Social Media Marketing', description: 'Enhance brand visibility and engage with your audience through strategic social media marketing campaigns.' },
+      { icon: '📍', title: 'Google Maps Listing', description: 'Boost your local presence and enhance brand visibility by optimizing your Google Maps listing for local search.' },
+      { icon: '🖱️', title: 'PPC Management', description: 'Drive targeted traffic to your business with professionally managed PPC campaigns.' },
+      { icon: '🎯', title: 'AIO Strategies', description: 'Boost your growth with comprehensive and tailored All-In-One marketing strategies and innovative solutions.' },
+      { icon: '🔍', title: 'SEO', description: 'Drive organic traffic and enhance brand visibility with our expert SEO services tailored to your business.' }
+    ];
+
+    const servicesGrid = document.getElementById('servicesGrid');
+    gridServices.forEach((service, index) => {
+      const card = document.createElement('div');
+      card.className = 'service-card scroll-animate';
+      card.style.transitionDelay = `${index * 100}ms`;
+      card.innerHTML = `
+        <div class="icon-box">${service.icon}</div>
+        <div class="card-title" style="font-size: 20px; margin-bottom: 12px;">${service.title}</div>
+        <div class="card-description" style="line-height: 1.6;">${service.description}</div>
+      `;
+      servicesGrid.appendChild(card);
+      observer.observe(card);
+    });
+
+    // Form Submission
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your message! We will get back to you soon.');
+      this.reset();
+    });
+
+    // Smooth Scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          targetElement.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

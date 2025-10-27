@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BoostMotive - Digital Excellence Delivered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* === Map Styling === */
+    .map-container {
+      margin-top: 60px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      height: 400px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .section-header h2 span.highlight {
+      color: #4CAF50;
+    }
+
+    @media (max-width: 768px) {
+      .map-container {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero-container" id="home">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="http://localhost/wordpress/wp-content/uploads/2025/10/1114951_Man_Woman_3840x2160-1.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <header class="header">
+  <div class="logo">
+    <img src="http://localhost/wordpress/wp-content/uploads/2025/10/WhatsApp_Image_2025-10-14_at_9.48.18_PM__1_-removebg-preview.png" 
+         alt="BoostMotive Logo" class="logo-img">
+    <span class="logo-text">BoostMotive</span>
+  </div>
+
+  <div class="menu-toggle" id="menuToggle">☰</div>
+
+  <nav class="nav-menu" id="navMenu">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="service.html" class="nav-link">Services</a>
+    <a href="http://localhost/wordpress/our-blogs/" class="nav-link">Our Blogs</a>
+    <a href="contact.html" class="nav-link">Contact Us</a>
+  </nav>
+
+  <a href="portfolio.html" class="btn-quote">Portfolio</a>
+</header>
+
+      <div class="hero-section">
+        <div class="hero-inner">
+          <div class="scroll-animate" style="transition-delay: 100ms;">
+            <div class="badge">
+              <span>★</span>
+              <span>Your Vision, Amplified by Technology</span>
+              <span>→</span>
+            </div>
+          </div>
+
+          <div class="scroll-animate" style="transition-delay: 200ms;">
+            <h2 class="subtitle">Transforming Ideas Into</h2>
+            <h1 class="title">
+              <span class="rotating-text">
+                <span class="text-item active">PPC Management</span>
+                <span class="text-item">SEO Optimization</span>
+                <span class="text-item">Web Development</span>
+              </span>
+            </h1>
+          </div>
+
+          <p class="description scroll-animate" style="transition-delay: 300ms;">
+            We craft digital experiences that captivate, convert, and scale.
+            From stunning websites to intelligent AI solutions,
+            <strong>we build the future of your brand.</strong>
+          </p>
+
+          <div class="cta-buttons scroll-animate" style="transition-delay: 400ms;">
+            <button class="btn-primary">Let's Create Magic Together →</button>
+            <button class="btn-secondary">View Our Work</button>
+          </div>
+
+          <div class="social-proof scroll-animate" style="transition-delay: 500ms;">
+            <span>⭐</span>
+            <span>Clutch</span>
+            <div class="divider"></div>
+            <span>4.8</span>
+            <div class="divider"></div>
+            <span>50+ Reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="contact-container">
+      <div class="scroll-animate">
+        <div class="section-header">
+          <h2 class="section-title" style="color: #1f2937;">Let's Start a <span class="highlight">Conversation</span></h2>
+          <p class="section-subtitle">Ready to transform your digital presence? Get in touch with us today.</p>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info scroll-animate" style="transition-delay: 200ms;">
+          <div>
+            <h3 style="font-size: 28px; font-weight: bold; margin-bottom: 16px;">Get in Touch</h3>
+            <p class="main-description">
+              Have a question or ready to start your project? We'd love to hear from you. 
+              Our team is standing by to help bring your vision to life.
+            </p>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <div class="info-title">Email Us</div>
+              <a href="mailto:info@boostmotive.com" style="color: #6b7280; text-decoration: none;">info@boostmotive.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <div class="info-title">Call Us</div>
+              <a href="tel:+1234567890" style="color: #6b7280; text-decoration: none;">+1 (234) 567-890</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="info-title">Visit Us</div>
+              <p style="color: #6b7280; margin: 0;">123 Digital Avenue<br>Tech City, TC 12345</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-animate" style="transition-delay: 300ms;">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label class="form-label" for="name">Your Name</label>
+              <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address</label>
+              <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number</label>
+              <input type="tel" id="phone" class="form-input" placeholder="+1 (234) 567-890">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Your Message</label>
+              <textarea id="message" class="form-textarea" placeholder="Tell us about your project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Google Map (No API Needed) -->
+      <div class="map-container scroll-animate" style="transition-delay: 400ms;">
+        <iframe
+          src="https://www.google.com/maps?q=123+Digital+Avenue,+Tech+City,+TC+12345&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Call Button -->
+  <a href="tel:+923001234567" class="floating-call">
+    <i class="fas fa-phone"></i>
+  </a>
+
+  <script>
+    // Rotating Text Animation
+    const textItems = document.querySelectorAll('.text-item');
+    let currentIndex = 0;
+    function rotateText() {
+      textItems[currentIndex].classList.remove('active');
+      currentIndex = (currentIndex + 1) % textItems.length;
+      textItems[currentIndex].classList.add('active');
+    }
+    setInterval(rotateText, 3000);
+
+    // Scroll Animations
+    const observerOptions = { threshold: 0.2, rootMargin: '0px 0px -50px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('animate-in');
+      });
+    }, observerOptions);
+    document.querySelectorAll('.scroll-animate').forEach((el) => observer.observe(el));
+
+    // Form Submission
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your message! We will get back to you soon.');
+      this.reset();
+    });
+
+    // Smooth Scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO Services - BoostMotive</title>
+  <link rel="stylesheet" href="assets/css/seo.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #333;
+    }
+
+    /* SEO Hero Section */
+    .seo-hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 10%;
+      background: #f9fff5;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .seo-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .seo-text h2 {
+      color: #8ee000;
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .seo-text p {
+      line-height: 1.8;
+      color: #555;
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+    }
+
+    /* Features */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .feature-item {
+      background: #fff;
+      border-left: 4px solid #8ee000;
+      padding: 12px 15px;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: 0.3s;
+      color: #444;
+    }
+
+    .feature-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .feature-item strong {
+      color: #8ee000;
+    }
+
+    /* Image */
+    .seo-image img {
+      width: 100%;
+      max-width: 450px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    /* Results Section */
+    .results-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      padding: 30px;
+      margin: 60px 10%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .results-header span {
+      display: inline-block;
+      background: #e9fce2;
+      color: #5aa400;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 6px 14px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    .results-main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .results-text {
+      flex: 1.2;
+      min-width: 280px;
+    }
+
+    .results-text h3 {
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+      color: #222;
+    }
+
+    .results-text p {
+      margin: 5px 0;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .results-stats {
+      display: flex;
+      flex: 1;
+      min-width: 280px;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .stat-box {
+      background: #f9fff5;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      flex: 1;
+      min-width: 150px;
+    }
+
+    .stat-box h4 {
+      color: #8ee000;
+      font-size: 1.8rem;
+      margin: 5px 0;
+    }
+
+    .stat-box p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .testimonial {
+      border-left: 4px solid #8ee000;
+      background: #f9fff5;
+      padding: 15px 20px;
+      border-radius: 8px;
+      font-style: italic;
+      color: #444;
+    }
+
+    .testimonial span {
+      display: block;
+      margin-top: 8px;
+      font-style: normal;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+     <section class="hero-container" id="home">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="http://localhost/wordpress/wp-content/uploads/2025/10/1114951_Man_Woman_3840x2160-1.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <header class="header">
+  <div class="logo">
+    <img src="http://localhost/wordpress/wp-content/uploads/2025/10/WhatsApp_Image_2025-10-14_at_9.48.18_PM__1_-removebg-preview.png" 
+         alt="BoostMotive Logo" class="logo-img">
+    <span class="logo-text">BoostMotive</span>
+  </div>
+
+  <div class="menu-toggle" id="menuToggle">☰</div>
+
+  <nav class="nav-menu" id="navMenu">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="service.html" class="nav-link">Services</a>
+    <a href="http://localhost/wordpress/our-blogs/" class="nav-link">Our Blogs</a>
+    <a href="contact.html" class="nav-link">Contact Us</a>
+  </nav>
+
+  <a href="portfolio.html" class="btn-quote">Portfolio</a>
+</header>
+
+    <div class="hero-section">
+      <div class="hero-inner">
+        <div class="scroll-animate" style="transition-delay: 100ms;">
+          <div class="badge">
+            <span>★</span>
+            <span>Your Vision, Amplified by Technology</span>
+            <span>→</span>
+          </div>
+        </div>
+
+        <div class="scroll-animate" style="transition-delay: 200ms;">
+          <h2 class="subtitle">Transforming Ideas Into</h2>
+          <h1 class="title">
+            <span class="rotating-text">
+              <span class="text-item active">PPC Management</span>
+              <span class="text-item">SEO Optimization</span>
+              <span class="text-item">Web Development</span>
+            </span>
+          </h1>
+        </div>
+
+        <p class="description scroll-animate" style="transition-delay: 300ms;">
+          We craft digital experiences that captivate, convert, and scale.
+          From stunning websites to intelligent AI solutions,
+          <strong>we build the future of your brand.</strong>
+        </p>
+
+        <div class="cta-buttons scroll-animate" style="transition-delay: 400ms;">
+          <button class="btn-primary">Let's Create Magic Together →</button>
+          <button class="btn-secondary">View Our Work</button>
+        </div>
+
+        <div class="social-proof scroll-animate" style="transition-delay: 500ms;">
+          <span>⭐</span>
+          <span>Clutch</span>
+          <div class="divider"></div>
+          <span>4.8</span>
+          <div class="divider"></div>
+          <span>50+ Reviews</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ======= SEO Services Section ======= -->
+  <section class="seo-hero">
+    <div class="seo-text">
+      <h2>SEO</h2>
+      <p>
+        Enhance your brand's visibility and drive sustainable organic traffic with our expert SEO services. 
+        We use proven strategies to improve your search engine rankings, helping you connect with customers actively looking for your products or services.
+      </p>
+
+      <div class="feature-grid">
+        <div class="feature-item">✔️ <strong>Keyword Research:</strong> Identify high-value search opportunities.</div>
+        <div class="feature-item">✔️ <strong>On-Page Optimization:</strong> Improve visibility through best SEO practices.</div>
+        <div class="feature-item">✔️ <strong>Content Strategy:</strong> Build authority with valuable, optimized content.</div>
+        <div class="feature-item">✔️ <strong>Backlink Building:</strong> Earn quality links for domain strength.</div>
+        <div class="feature-item">✔️ <strong>Technical SEO:</strong> Optimize site speed, structure, and crawlability.</div>
+        <div class="feature-item">✔️ <strong>Performance Tracking:</strong> Measure growth through analytics and reports.</div>
+      </div>
+    </div>
+
+    <div class="seo-image">
+      <img src="assets\images\seo.jpg" alt="SEO Services">
+    </div>
+  </section>
+
+  <!-- ======= Results Section ======= -->
+  <div class="results-card">
+    <div class="results-header">
+      <span>Real-Life Example</span>
+    </div>
+    <div class="results-main">
+      <div class="results-text">
+        <h3>SEO for SaaS Platform</h3>
+        <p><strong>Client:</strong> B2B SaaS Product</p>
+        <p><strong>Challenge:</strong> Low visibility and poor keyword targeting.</p>
+        <p><strong>Solution:</strong> Full technical audit, restructured content strategy, and backlink outreach.</p>
+      </div>
+      <div class="results-stats">
+        <div class="stat-box">
+          <h4>160%</h4>
+          <p>Increase in organic traffic</p>
+        </div>
+        <div class="stat-box">
+          <h4>80+</h4>
+          <p>Target keywords on page one</p>
+        </div>
+        <div class="stat-box">
+          <h4>25%</h4>
+          <p>Higher inbound lead conversions</p>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial">
+      “The SEO results were phenomenal. From being invisible to dominating SERPs in under six months.” 
+      <span>— CTO, SaaSify</span>
+    </div>
+  </div>
+
+  <script>
+    // Rotating Text Animation
+    const textItems = document.querySelectorAll('.text-item');
+    let currentIndex = 0;
+
+    function rotateText() {
+      textItems[currentIndex].classList.remove('active');
+      currentIndex = (currentIndex + 1) % textItems.length;
+      textItems[currentIndex].classList.add('active');
+    }
+
+    setInterval(rotateText, 3000);
+
+    // Scroll Animations
+    const observerOptions = {
+      threshold: 0.2,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-in');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.scroll-animate').forEach((el) => {
+      observer.observe(el);
+    });
+
+    // Horizontal Scrolling Services
+    const services = [
+      { icon: '🎯', title: 'AIO', description: 'All-In-One marketing strategies' },
+      { icon: '🔍', title: 'SEO', description: 'Search engine optimization' },
+      { icon: '💻', title: 'Web Development', description: 'Custom website solutions' },
+      { icon: '📱', title: 'SMM', description: 'Social media marketing' },
+      { icon: '📍', title: 'Google Maps', description: 'Local business listing' },
+      { icon: '📈', title: 'PPC', description: 'Pay-per-click campaigns' }
+    ];
+
+    const scrollContainer = document.getElementById('horizontalScroll');
+    const duplicatedServices = [...services, ...services, ...services];
+
+    duplicatedServices.forEach(service => {
+      const card = document.createElement('div');
+      card.className = 'service-card-horizontal';
+      card.innerHTML = `
+        <div class="icon-circle">${service.icon}</div>
+        <div class="card-title">${service.title}</div>
+        <div class="card-description">${service.description}</div>
+      `;
+      scrollContainer.appendChild(card);
+    });
+
+    let scrollPosition = 0;
+    const scrollSpeed = 0.5;
+    let animationFrameId;
+    let isPaused = false;
+
+    function scroll() {
+      if (!isPaused) {
+        scrollPosition += scrollSpeed;
+        
+        if (scrollPosition >= scrollContainer.scrollWidth / 2) {
+          scrollPosition = 0;
+        }
+        
+        scrollContainer.scrollLeft = scrollPosition;
+      }
+      animationFrameId = requestAnimationFrame(scroll);
+    }
+
+    animationFrameId = requestAnimationFrame(scroll);
+
+    scrollContainer.addEventListener('mouseenter', () => {
+      isPaused = true;
+    });
+
+    scrollContainer.addEventListener('mouseleave', () => {
+      isPaused = false;
+    });
+
+    // Services Grid
+    const gridServices = [
+      { icon: '💻', title: 'Website Development', description: 'Establish a powerful online presence with a professionally crafted, responsive website that enhances brand visibility.' },
+      { icon: '📱', title: 'Social Media Marketing', description: 'Enhance brand visibility and engage with your audience through strategic social media marketing campaigns.' },
+      { icon: '📍', title: 'Google Maps Listing', description: 'Boost your local presence and enhance brand visibility by optimizing your Google Maps listing for local search.' },
+      { icon: '🖱️', title: 'PPC Management', description: 'Drive targeted traffic to your business with professionally managed PPC campaigns.' },
+      { icon: '🎯', title: 'AIO Strategies', description: 'Boost your growth with comprehensive and tailored All-In-One marketing strategies and innovative solutions.' },
+      { icon: '🔍', title: 'SEO', description: 'Drive organic traffic and enhance brand visibility with our expert SEO services tailored to your business.' }
+    ];
+
+    const servicesGrid = document.getElementById('servicesGrid');
+    gridServices.forEach((service, index) => {
+      const card = document.createElement('div');
+      card.className = 'service-card scroll-animate';
+      card.style.transitionDelay = `${index * 100}ms`;
+      card.innerHTML = `
+        <div class="icon-box">${service.icon}</div>
+        <div class="card-title" style="font-size: 20px; margin-bottom: 12px;">${service.title}</div>
+        <div class="card-description" style="line-height: 1.6;">${service.description}</div>
+      `;
+      servicesGrid.appendChild(card);
+      observer.observe(card);
+    });
+
+    // Form Submission
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your message! We will get back to you soon.');
+      this.reset();
+    });
+
+    // Smooth Scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          targetElement.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
